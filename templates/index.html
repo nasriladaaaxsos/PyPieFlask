@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page</title>
+    <link rel="stylesheet" href="{{ url_for('static' , filename= 'style.css')   }}">
+</head>
+
+<body>
+
+    <h1> Hello World!</h1>
+    <p>{{  num  }}   </p> <!-- Jinja 2-->
+
+
+    {%  for i in range( 0 , 10, 1)  %}
+        <p> Alaa</p>
+    {% endfor   %}
+
+    {%  if myname == 'DinaAslan' %}
+        <p>Hello Bara</p>
+    {% endif %}
+
+</body>
+
+</html>

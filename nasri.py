@@ -50,6 +50,16 @@ def signup_post_request():
 def hello(name):
     print(name)
     return render_template('hello.html')
+#create pie (fill pie name, and description) - Group 1
+
+
+#Edit pie (fill pie name, and description) - Group 2
+
+
+# View all pies - Group 3
+
+
+# Contac us or abour us - get request only  - Group 4
 
 if __name__ == "__main__":
     app.run(debug=True)

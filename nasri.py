@@ -61,5 +61,8 @@ def hello(name):
 
 # Contac us or abour us - get request only  - Group 4
 
+def Dina_test():
+    return render_template("index.html")
+    
 if __name__ == "__main__":
     app.run(debug=True)
